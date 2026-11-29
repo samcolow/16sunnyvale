@@ -39,8 +39,8 @@ button.sec{background:var(--surface);color:var(--fg);border-color:var(--line)}
 .legend{font-size:13px;color:var(--muted);margin:0}
 .photos{grid-column:2/4;display:flex;flex-wrap:wrap;gap:8px;margin:0}
 .photos img{width:84px;height:84px;object-fit:cover;border-radius:8px;border:1px solid var(--line);cursor:zoom-in;background:var(--code)}
-.lightbox{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.85);display:grid;place-items:center;padding:16px;cursor:zoom-out}
-.lightbox img{max-width:100%;max-height:100%;border-radius:8px}
+.lightbox{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.85);display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box;cursor:zoom-out}
+.lightbox img{max-width:calc(100vw - 32px);max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);width:auto;height:auto;object-fit:contain;border-radius:8px}
 .item.closed{opacity:.6}
 .hide{display:none!important}
 @media print{body{background:#fff;color:#000}.bar,#gate,button{display:none!important}.card{break-inside:avoid;border-color:#999}}
